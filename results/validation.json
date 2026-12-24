@@ -1,0 +1,8 @@
+{
+  "N_checked": 340728,
+  "maximum_normalized_logit_score": 5.282493858803221e-18,
+  "finite_difference_gradient_error": 6.920809866825833e-19,
+  "independent_adjusted_probability_difference": 0.188412418987533,
+  "Taylor_domain_covariance_toy_max_error": 0.0,
+  "checks_passed": true
+}

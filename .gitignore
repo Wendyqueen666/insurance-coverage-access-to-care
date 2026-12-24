@@ -1,0 +1,4 @@
+raw/
+*.gz
+*.zip
+__pycache__/
